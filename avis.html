@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Avis clients — Melvil Ayoub</title>
+<meta name="claude:search" content="Page d'avis clients d'un développeur web pour commerçants : liste des avis validés avec note sur 5 et formulaire pour déposer son propre avis. Fond crème, texte noir, accent bleu.">
+<meta name="description" content="Les avis des commerçants pour qui j'ai créé un site, et un formulaire pour laisser le vôtre.">
+<meta name="theme-color" content="#F5F4F0">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600&display=swap" media="print" onload="this.media='all'">
+<script type="module" src="/src/avis.js"></script>
+</head>
+<body class="page-avis">
+<header class="top">
+  <a class="brand" href="./" aria-label="Melvil Ayoub, accueil">Melvil Ayoub</a>
+  <nav class="top__nav"><a class="top__link" href="./#contact">Contact</a></nav>
+</header>
+<main>
+  <section class="section avis__intro">
+    <div class="wrap wrap--narrow">
+      <p class="kicker">Avis</p>
+      <h1 class="h2">Ce que disent mes clients.</h1>
+      <p class="lede">Seuls les avis de vrais clients, avec le lien de leur site, sont publiés après vérification.</p>
+      <p class="avis__summary" id="summary" hidden></p>
+      <ol class="reviews" id="reviews" aria-live="polite"><li class="reviews__empty">Aucun avis pour le moment.</li></ol>
+    </div>
+  </section>
+  <section class="section section--ruled" id="laisser">
+    <div class="wrap wrap--narrow">
+      <h2 class="h2">Laisser un avis.</h2>
+      <form class="form" id="form" novalidate>
+        <fieldset class="form__rating">
+          <legend>Votre note</legend>
+          <div class="rating" id="rating"></div>
+        </fieldset>
+        <label>Votre prénom et nom<input name="name" required minlength="2" maxlength="60" autocomplete="name"></label>
+        <label>Votre commerce <span class="opt">(facultatif)</span><input name="business" maxlength="80"></label>
+        <label>Adresse de votre site<input name="site" type="url" required placeholder="https://" maxlength="200" autocomplete="url"></label>
+        <label>Votre avis<textarea name="message" required minlength="10" maxlength="800" rows="5"></textarea></label>
+        <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn btn--primary" type="submit">Envoyer mon avis</button>
+        <p class="form__msg" id="msg" role="status"></p>
+        <p class="fine">Votre avis m'est envoyé par e-mail et publié après vérification. Il doit refléter une vraie expérience avec mon travail.</p>
+      </form>
+    </div>
+  </section>
+</main>
+<footer class="foot"><div class="wrap"><p><a href="./">Retour au site</a> · © 2026 Melvil Ayoub. Facturation via une société établie.</p></div></footer>
+</body>
+</html>
