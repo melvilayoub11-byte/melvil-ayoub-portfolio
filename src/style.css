@@ -164,3 +164,8 @@ a{color:inherit}
 .foot a{text-decoration:underline}
 .offer__after{margin-top:22px;padding-top:18px;border-top:1px solid rgba(245,244,240,.2);font-size:15px}
 .offer__after strong{color:#8F91FF;font-weight:600}
+
+/* captures des réalisations */
+a.demo__shot{display:block;padding:0;gap:0;text-decoration:none;position:relative}
+.demo__shot img{display:block;width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .6s var(--ease)}
+@media(hover:hover){a.demo__shot:hover img{transform:scale(1.03)}}
